@@ -115,6 +115,7 @@ Then open `notebooks/ratemyrecipe_eda.ipynb` in the browser. Run the notebook wi
 
 ```text
 RecipeRank/
+├── .gitignore                     # Files and folders ignored by Git
 ├── app.py                         # Streamlit entry point and interactive ranking views
 ├── reciperank/
 │   ├── __init__.py                # Package initialization
