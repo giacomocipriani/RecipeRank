@@ -50,7 +50,7 @@ The data loader in [`reciperank/data.py`](reciperank/data.py) reads and cleans t
 
 Rating metrics in [`reciperank/analysis.py`](reciperank/analysis.py) are calculated from positive ratings; zero ratings are excluded from rating averages and dispersion statistics. Interaction counts include all interactions, including zero-rating interactions. The EDA notebook, [`notebooks/ratemyrecipe_eda.ipynb`](notebooks/ratemyrecipe_eda.ipynb), documents the exploratory analysis that informed the data-cleaning and ranking work.
 
-The dataset CSVs are excluded from Git and are not included in new commits after they are removed from Git tracking. They are still required locally for the app and notebook: keep or place both actual CSV files in `data/`. Anyone cloning the repository can download the datasets from [Kaggle](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions).
+The dataset CSVs are not stored in this repository (see .gitignore). They are still required locally for the app and notebook: keep or place both actual CSV files in `data/`. Anyone cloning the repository can download the datasets from [Kaggle](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions).
 
 ## Libraries
 
